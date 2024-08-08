@@ -1,6 +1,17 @@
 # Setting Up the BMC
 This guide will walk you through setting up the Baseboard Management Controller (BMC) on your server.
-Here is a video featuring the steps outlined below [Setting Up the BMC](https://youtu.be/o4y_G4bLZgs)
+Here is a video featuring the steps outlined below:
+
+<div align="center">
+  <a href="https://youtu.be/o4y_G4bLZgs">
+    <img src="https://img.youtube.com/vi/o4y_G4bLZgs/0.jpg" alt="Watch the video">
+  </a>
+</div>
+
+
+
+***
+
 
 ## 1. Initial Setup
 1. Connect Hardware:
