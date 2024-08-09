@@ -1,4 +1,6 @@
-# Prerequisites 
+#Locating and Replacing an SSD in an Intel RAID Array Using RAID Web Console 3
+
+## Prerequisites 
 - Ensure you have administrative access to the RAID Web Console 3. 
     - Download Link: [RWC3 Download](https://webdrivers.blob.core.windows.net/drivers/server/Intel/RWC3_Win_v007.017.011.000.zip) 
 - Backup all important data before proceeding. 
@@ -7,21 +9,21 @@
 
 ***
 
-# Steps 
+## Steps 
 
-## Install RAID Web Console 3 (RWC3)
+### Install RAID Web Console 3 (RWC3)
 1. Unzip the folder
 2. Run the installer
     - For connecting to a local RAID card, install the standalone version
     - For connecting to a remote RAID card, install the gateway version
 
-## Accessing the RAID Web Console 3 
+### Accessing the RAID Web Console 3 
 1. Open the RAID Web Console 3 (RWC3) application.
 2. Log in with your administrative credentials.
 
 ![](https://github.com/kcox-ByteSpeed/Test_Intel_Documentation/blob/main/Images/1.png)
 
-## Disabling The Alarm
+### Disabling The Alarm
 1. On the home page in the controller information section, uncheck the `Alarm checkbox`.
     - Unchecked means the alarm is disabled
     - Checked means the alarm is enabled
@@ -30,13 +32,13 @@
 
 ![](https://github.com/kcox-ByteSpeed/Test_Intel_Documentation/blob/main/Images/RAID_Alarm.png)
 
-## Identifying the Degraded Virtual Drive 
+### Identifying the Degraded Virtual Drive 
 1. Click on the + icon to view critical issues. 
 2. Identify the virtual drive in a degraded state, indicated by a red warning banner.
 
 ![](https://github.com/kcox-ByteSpeed/Test_Intel_Documentation/blob/main/Images/2.png)
 
-## Navigating to the Drive Group 
+### Navigating to the Drive Group 
 1. Click on the RAID button. 
 
 ![](https://github.com/kcox-ByteSpeed/Test_Intel_Documentation/blob/main/Images/3_1.png)
@@ -50,7 +52,7 @@
 
 ![](https://github.com/kcox-ByteSpeed/Test_Intel_Documentation/blob/main/Images/3_3.png)
 
-## Locating The Faulty SSD
+### Locating The Faulty SSD
 1. Click on Physical Drives to see a list of physical drives. 
 2. Select the degraded drive. 
 3. On the left, click Start Locating
@@ -61,12 +63,12 @@
 
 ![](https://github.com/kcox-ByteSpeed/Test_Intel_Documentation/blob/main/Images/4_4.png)
 
-## Replacing the Faulty SSD
+### Replacing the Faulty SSD
 1. Remove the faulty SSD from its slot. It is critical you remove the correct drive. 
 2. Insert the new SSD into the same slot.
     - Wait for the RWC3 page to reload (this may take several minutes)
 
-## Configuring the New SSD
+### Configuring the New SSD
 1. Click on the Drives tab. 
 2. Expand the Unconfigured Drive section.
 3. Select the unconfigured drive and click Make Unconfigured Good.
@@ -86,7 +88,7 @@
 
 ![](https://github.com/kcox-ByteSpeed/Test_Intel_Documentation/blob/main/Images/6_7.png)
 
-## Rebuilding the RAID Array
+### Rebuilding the RAID Array
 1. Go to the Drive Groups tab and expand the drive group. 
 2. Click on Physical Devices and select the new drive (it should be marked). 
 3. Click Start Rebuild
@@ -108,7 +110,7 @@
 
 ![](https://github.com/kcox-ByteSpeed/Test_Intel_Documentation/blob/main/Images/Monitor_Raid_Rebuild.png)
 
-## Verifying the Rebuild
+### Verifying the Rebuild
 
 **Note: The yellow symbol next to the new drive should disappear when the rebuild finishes.**
 
@@ -119,7 +121,7 @@
 
 ![](https://github.com/kcox-ByteSpeed/Test_Intel_Documentation/blob/main/Images/8_1.png)
 
-## Enabling The Alarm
+### Enabling The Alarm
 
 **Do not forget to do this!**
 
