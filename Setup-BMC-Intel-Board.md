@@ -16,7 +16,7 @@ Here is a video featuring the steps outlined below. Click the image to watch the
     - Plug in a mouse, keyboard, and monitor to your server.
 2. Restart the Server:
     - Power on or restart the server.
-    - During boot, rapidly press F2 to enter the System Setup.
+    - During boot, rapidly press <KBD>F2</KBD> to enter the System Setup.
 
 ## 2. Entering UEFI and Navigating
 1. Access UEFI:
@@ -55,7 +55,7 @@ Here is a video featuring the steps outlined below. Click the image to watch the
 
 ## 5. Finalizing and Accessing BMC
 1. Save and Exit:
-    - Press F10 to save changes and exit the setup.
+    - Press <KBD>F10</KBD> to save changes and exit the setup.
 
 2. Access the BMC:
     - Ensure the management port is connected to your network via Ethernet.
