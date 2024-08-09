@@ -16,13 +16,11 @@ I will post links to other pages here :)
 
 ***
 
-</Intel>
-
-***
-
+</Details>
 <Details> 
     <summary> <h2>AMD</h2> </summary>
+Testing
 
 ***
 
-</AMD>
+</Details>
