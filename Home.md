@@ -17,7 +17,7 @@ I will post links to other pages here :)
 ***
 
 </Details>
-<Details open> 
+<Details> 
     <summary> <h2>AMD</h2> </summary>
 Testing
 
