@@ -12,8 +12,8 @@
 
 ***
 
-</Details open>
-<Details> 
+</Details>
+<Details open> 
     <summary> <h2>AMD</h2> </summary>
 Testing
 
