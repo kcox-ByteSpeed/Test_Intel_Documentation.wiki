@@ -7,9 +7,14 @@
 
 # Steps 
 
-## Accessing the RAID Web Console 3 
+## Install RAID Web Console 3 (RWC3)
+1. Unzip the folder
+2. Run the installer
+    - For connecting to a local RAID card, install the standalone version
+    - For connecting to a remote RAID card install the gateway version
 
-1. Open your web browser and navigate to the RAID Web Console 3 URL. 
+## Accessing the RAID Web Console 3 
+1. Open the RAID Web Console 3 (RWC3) application.
 2. Log in with your administrative credentials.
 
 ![](https://github.com/kcox-ByteSpeed/Test_Intel_Documentation/blob/main/Images/1.png)
