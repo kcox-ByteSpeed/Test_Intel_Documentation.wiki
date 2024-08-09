@@ -1,5 +1,6 @@
 # [Home](https://github.com/kcox-ByteSpeed/Test_Intel_Documentation/wiki)
-<Details> <summary> <h2>Intel </h2> </summary>
+<Details> 
+    <summary> <h2>Intel </h2> </summary>
 
 ### RAID
 - [Locating and Replacing an SSD in an Intel RAID Array Using RAID Web Console 3](https://github.com/kcox-ByteSpeed/Test_Intel_Documentation/wiki/Locating-and-Replacing-an-SSD-in-an-Intel-RAID-Array-Using-RAID-Web-Console-3)
@@ -11,4 +12,12 @@
 
 ***
 
-</Intel>
+</Details>
+<Details> 
+    <summary> <h2>AMD</h2> </summary>
+Testing
+
+***
+
+</Details>
+
