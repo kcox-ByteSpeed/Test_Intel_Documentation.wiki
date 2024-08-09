@@ -52,12 +52,15 @@
 
 ## Replacing the Faulty SSD
 1. Remove the faulty SSD from its slot. It is critical you remove the correct drive. 
-2. Insert the new SSD into the same slot. 
+2. Insert the new SSD into the same slot.
+    - Wait for the RWC3 page to reload (this may take several minutes)
 
 ## Configuring the New SSD
 1. Click on the Drives tab. 
-2. Expand the Unconfigured Drive section. 
-3. Select the unconfigured drive and click Make Unconfigured Good. Wait for the page to reload.
+2. Expand the Unconfigured Drive section.
+3. Select the unconfigured drive and click Make Unconfigured Good.
+    - Confirm if necessary.
+    - Wait for the page to reload.
 
 ![](https://github.com/kcox-ByteSpeed/Test_Intel_Documentation/blob/main/Images/6_1.png)
 
@@ -80,13 +83,17 @@
 ![](https://github.com/kcox-ByteSpeed/Test_Intel_Documentation/blob/main/Images/7_1.png)
 
 4. Monitor the rebuild process, which may take some time depending on the size of the disk and type of RAID.
+    1. Select the new drive in the drive group (See steps 1-3 above)
+    2. Click on the ellipses on the left-hand side of the page ...
+    3. In the pop-up window, ensure the `Status` says `Rebuilding`
+    4. The Symbol will change from red to yellow after you start the rebuild process
 
 ![](https://github.com/kcox-ByteSpeed/Test_Intel_Documentation/blob/main/Images/7_4.png)
 
 ## Verifying the Rebuild
-1. Go back to the drive group and select the new drive 
+1. Go back to the drive group and select the new drive as you did in the previous section
 2. Click on the ellipsis (…) to display more information. 
-3. Ensure the status is Online. 
-4. Verify there are no other issues with the RAID card
+3. Ensure the `Status` is `Online`. 
+4. Verify there are no other `Critical Issues` with the RAID card by returning to the home page and looking for red error indicators
 
 ![](https://github.com/kcox-ByteSpeed/Test_Intel_Documentation/blob/main/Images/8_1.png)
