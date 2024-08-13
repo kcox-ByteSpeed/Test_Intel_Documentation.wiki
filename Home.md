@@ -3,7 +3,7 @@ I will post links to other pages here :)
 
 ***
 
-<Details open> 
+<Details closed> 
     <summary> <h2>Intel </h2> </summary>
 
 ### RAID
