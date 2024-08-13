@@ -1,5 +1,3 @@
-#Locating and Replacing an SSD in an Intel RAID Array Using RAID Web Console 3
-
 ## Prerequisites 
 - Ensure you have administrative access to the RAID Web Console 3. 
     - Download Link: [RWC3 Download](https://webdrivers.blob.core.windows.net/drivers/server/Intel/RWC3_Win_v007.017.011.000.zip) 
