@@ -59,7 +59,7 @@
     - Under User2, set the privilege to the desired level (`User`, `Operator`, `Administrator`, `No Access`).
     - Change the user status to `Enabled`
     - Set a username and a secure password
-    - **Note:** You can `enable` complex passwords under `User Configuration > Enable Complex Password`. Once enabled, the password complexity criteria will be displayed on the right-hand side of the screen.
+    > **Note:** You can `enable` complex passwords under `User Configuration > Enable Complex Password`. Once enabled, the password complexity criteria will be displayed on the right-hand side of the screen.
 
 3. (Optional) Set Up Additional Users:
     - If needed, set up additional users with desired privileges
