@@ -2,6 +2,15 @@
 
 > This tutorial provides step-by-step instructions to update the BIOS and firmware of the Intel® Server Board M50CYP Family using the uEFI System Update Package (SUP). Before proceeding, ensure you meet the prerequisites and follow the instructions carefully to avoid any issues during the update process.
 
+> Here is a video featuring the steps outlined below. Click the image to watch the video on YouTube:
+> <div align="left">
+>  <a href="https://youtu.be/KmrpBfWQC9M" target="_blank">
+>    <img src="https://youtu.be/KmrpBfWQC9M/0.jpg" alt="Watch the video on YouTube">
+>  </a>
+> </div>
+
+***
+
 ## Prerequisites
 1. Hardware Requirements:
     - Intel® Server Board M50CYP Family
