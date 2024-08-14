@@ -5,7 +5,7 @@
 > Here is a video featuring the steps outlined below. Click the image to watch the video on YouTube:
 > <div align="left">
 >  <a href="https://youtu.be/KmrpBfWQC9M" target="_blank">
->    <img src="https://youtu.be/KmrpBfWQC9M/0.jpg" alt="Watch the video on YouTube">
+>    <img src="https://img.youtube.com/vi/KmrpBfWQC9M/0.jpg" alt="Watch the video on YouTube">
 >  </a>
 > </div>
 
