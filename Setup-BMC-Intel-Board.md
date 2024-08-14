@@ -1,12 +1,12 @@
 # Setting Up the BMC
-This guide will walk you through setting up the Baseboard Management Controller (BMC) on your server.
+> This guide will walk you through setting up the Baseboard Management Controller (BMC) on your server.
 
-Here is a video featuring the steps outlined below. Click the image to watch the video on YouTube:
-<div align="left">
-  <a href="https://youtu.be/o4y_G4bLZgs" target="_blank">
-    <img src="https://img.youtube.com/vi/o4y_G4bLZgs/0.jpg" alt="Watch the video on YouTube">
-  </a>
-</div>
+> Here is a video featuring the steps outlined below. Click the image to watch the video on YouTube:
+> <div align="left">
+>  <a href="https://youtu.be/o4y_G4bLZgs" target="_blank">
+>    <img src="https://img.youtube.com/vi/o4y_G4bLZgs/0.jpg" alt="Watch the video on YouTube">
+>  </a>
+> </div>
 
 ***
 
@@ -20,37 +20,36 @@ Here is a video featuring the steps outlined below. Click the image to watch the
 
 ## 2. Entering UEFI and Navigating
 1. Access UEFI:
-    - Once in UEFI, use the arrow keys to navigate.
-2. Navigate to Server Management:
-    - Scroll down to Server Management and press Enter.
+    - Once in UEFI, use the arrow keys to navigate
+2. Navigate to Server Management and press <KBD>Enter</KBD>
+
 3. Configure BMC LAN:
-    - Navigate to the bottom of the page to BMC LAN Configuration and press Enter.
+    - Navigate to the bottom of the page to `BMC LAN Configuration` and press <KBD>Enter</KBD>
 
 
 ## 3. Configuring BMC Network Settings
 1. Dedicated Management LAN Configuration:
-    - Enter your network information under Dedicated Management LAN Configuration:
-        - Set a static or dynamic IPv4 address.
-        - Enter the subnet mask.
-        - Enter the gateway.
-    - Plug an Ethernet cable into the management port of the server.
+    - Enter your network information under `Dedicated Management LAN Configuration`:
+        - Set a static or dynamic IPv4 address (Static is recommended for most applications)
+        - Enter the subnet mask
+        - Enter the gateway
+    - Plug an Ethernet cable into the management port of the server
 
 2. (Optional) Baseboard LAN Configuration:
-    - If desired, navigate to Baseboard LAN Configuration to set up another network address.
-    - This will enable remote management over the onboard Ethernet NIC.
+    - If desired, navigate to Baseboard LAN Configuration to set up another network address
+    - This will enable remote management over the onboard Ethernet NIC
 
 
-## 4. Setting Up User Configuration
-1. Navigate to User Configuration:
-    - At the top of the page, navigate to User Configuration and press Enter.
+## 4. User Configuration
+1. At the top of the page, navigate to `User Configuration` and press <KBD>Enter</KBD>:
 
 2. Set Privileges for User2:
-    - Under User2, set the privilege to the desired level (User, Operator, Administrator, No Access).
-    - Change the user status to Enabled.
-    - Set a username and a secure password.
+    - Under User2, set the privilege to the desired level (`User`, `Operator`, `Administrator`, `No Access`)
+    - Change the user status to `Enabled`
+    - Set a `username` and a secure `password`
 
 3. (Optional) Set Up Additional Users:
-    - If needed, set up additional users with different privileges.
+    - If needed, set up additional users with desired privileges
 
 
 ## 5. Finalizing and Accessing BMC
