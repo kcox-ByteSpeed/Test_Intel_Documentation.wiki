@@ -1,4 +1,4 @@
-# Updating the BIOS on Intel® Server Board M50CYP Family
+# Updating the BIOS on Intel® Server Board M50CYP Family via UEFI
 
 > This tutorial provides step-by-step instructions to update the BIOS and firmware of the `Intel® Server Board M50CYP Family` using the uEFI System Update Package (SUP). The procedure described here applies to version `R01.01.0009` and will generally work for later versions. Read documentation on [Intel's site][intel] to ensure you meet the prerequisites and follow the instructions carefully to avoid any issues during the update process.
 
