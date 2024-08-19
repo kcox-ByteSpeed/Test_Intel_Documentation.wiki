@@ -98,15 +98,16 @@
     - Delete the `Linux_x64` directory.
 
 ## Log File Descriptions
-- **sysinfo_log.txt:** Contains platform firmware inventory, sensor data, SMBIOS information, processor and memory details, and operating system information.
-- **RAID_NVRAMlog.txt:** Includes RAID settings and logs.
-- **PCI_Log.txt:** Contains PCI bus device information.
-- **OS_Eventlog.txt:** Contains the operating system event log.
-- **SATA_log.txt:** Includes SATA port information.
+- **BMC SEL (System Event Log):** Captures critical hardware events, error codes, and system status messages from the Baseboard Management Controller (BMC). Presented as Hexadecimal or human-readable text. 
+- **BIOS_Settings.txt:** Contains a snapshot of the current BIOS settings, which can be useful for diagnosing configuration-related issues.
+- **Memory_Dump.log:** Provides details on memory usage, errors, and configuration.
+- **Device_Manager_Log.txt:** Logs all detected hardware devices and their driver statuses, helping to identify any hardware compatibility issues.
+- **Network_Configuration.txt:** Documents the server's network settings, including IP addresses, MAC addresses, and VLAN configurations.
+- **FRU_Data.txt:** Stores Field Replaceable Unit (FRU) data, including serial numbers and part numbers, essential for hardware inventory management.
 
 ## Important Notes
-- **Backplane Drives:** SysInfo may not retrieve hard drive information if drives are installed onto a backplane.
-- **Driver Certification:** The `memrwd.sys` driver used by SysInfo to collect PCI/SATA information is not WHQL certified.
+- **Backplane Drives:** SysInfo may not retrieve hard drive information if the drives are installed onto a backplane. Ensure drives are connected directly to the system board for accurate log collection.
+- **Driver Certification:** The `memrwd.sys` driver used by SysInfo to collect PCI/SATA information is not WHQL certified, which may lead to warnings during installation on Windows systems.
 
 
 ## Sources
@@ -125,6 +126,7 @@
 | Revision | Date       | Comments                                                                 | Author     |
 |----------|------------|--------------------------------------------------------------------------|------------|
 | 1.0      | 08/19/2024 | Initial release | Keegan Cox |
+| 1.1      | 08/19/2024 | Revisions | Keegan Cox |
 
 
 
