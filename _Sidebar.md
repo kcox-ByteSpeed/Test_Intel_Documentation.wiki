@@ -1,5 +1,5 @@
 # [Home](https://github.com/kcox-ByteSpeed/Test_Intel_Documentation/wiki)
-<Details closed> 
+<Details open> 
     <summary> <h2>Intel </h2> </summary>
 
 ### RAID
