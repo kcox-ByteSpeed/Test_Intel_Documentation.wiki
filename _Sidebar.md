@@ -22,7 +22,7 @@
 </Details>
 <Details clsoed> 
     <summary> <h2>AMD</h2> </summary>
-Testing
+In development...
 
 ***
 
