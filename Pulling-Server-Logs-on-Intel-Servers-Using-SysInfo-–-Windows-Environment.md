@@ -19,32 +19,33 @@
 1. [Download the SysInfo Utility:][sysinfo_video]
 2. Prepare the Environment:
     - Boot the server into Windows with Windows Management Instrumentation (WMI) enabled.
-    - Create a local directory (e.g., C:\sysinfo) and unzip the downloaded .zip file into this directory.
+    - Create a local directory (e.g., `C:\sysinfo`) and unzip the downloaded .zip file into this directory.
 
 3. Install the Driver:
-    - Navigate to Win_x64\Drivers and run install.bat to install the SMI driver.
+    - Navigate to `C:\sysinfo\Win_x64\Drivers` and run `install.bat` to install the SMI driver.
 
 4. Run the Utility:
-- Navigate to Win_x64\Binaries and run sysinfo.exe as an administrator.
-- The collected data is saved in five log files (sysinfo_log.txt, RAID_NVRAMlog.txt, OS_Eventlog.txt, SATA_log.txt, PCI_log.txt) in the LogFiles folder.
+- Navigate to `C:\sysinfo\Win_x64\Binaries` and run `sysinfo.exe` as an **administrator.**
+- The collected data is saved in five log files (`sysinfo_log.txt`, `RAID_NVRAMlog.txt`, `OS_Eventlog.txt`, `SATA_log.txt`, `PCI_log.txt`) in the LogFiles folder.
 
 ## Command Usage
-- Basic Command: sysinfo.exe
-- Non-Interactive Mode: sysinfo.exe -ni
-- SATA and PCI Information: sysinfo.exe -sata -pci
+- Basic Command: `sysinfo.exe`
+- Non-Interactive Mode: `sysinfo.exe -ni`
+- SATA and PCI Information: `sysinfo.exe -sata -pci`
 
 ## Removal Instructions
 1. Navigate to the directory where SysInfo was installed.
-2. Run uninstall.bat in the Win_x64\Drivers directory to uninstall the utility.
+2. Run `uninstall.bat` in the `Win_x64\Drivers` directory to uninstall the utility.
 
 ## Log File Descriptions
-- Device_Manager_Log.txt: Logs detected hardware devices and their driver statuses.
-- Network_Configuration.txt: Documents the server's network settings, including IP addresses and VLAN configurations.
-- FRU_Data.txt: Stores Field Replaceable Unit (FRU) data, including serial numbers and part numbers.
+- **sysinfo_log.txt:** Captures comprehensive platform and system information, including platform firmware inventory, sensor data records, BMC settings (e.g., SEL, user, LAN, SOL, power restore, and channel settings), SMBIOS types (1, 2, and 3), memory, processor, SATA, IDE/SCI, hard drive, operating system information, device manager information, BIOS settings, and the list of installed software.
+- **RAID_NVRAMlog.txt:** Contains RAID settings and related RAID log data.
+- **OS_Eventlog.txt:** Logs entries from the operating system's event log.
+- **SATA_log.txt:** Records detailed SATA device information.
+- **PCI_log.txt:** Logs information related to the PCI Bus, including details about connected PCI devices.
 
 ## Important Notes
-- Driver Certification: The memrwd.sys driver used by SysInfo to collect PCI/SATA information is not WHQL certified, which may lead to warnings during installation.
-
+- Driver Certification: The `memrwd.sys` driver used by SysInfo to collect PCI/SATA information is not WHQL certified, which may lead to warnings during installation.
 
 ## Sources
 - [Intel® Server BIOS Support Central][support_central]
