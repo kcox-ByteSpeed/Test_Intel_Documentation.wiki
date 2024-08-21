@@ -12,7 +12,10 @@
 - [Updating BIOS Firmware on Intel® Server Board MCP50CYP Family via UEFI][BIOS_M50CYP_UEFI]
 
 ### Tools
-- [Pulling Server Logs on Intel Servers Using SysInfo][sysinfo_logs]
+- [Technician guide -- Pulling Server Logs on Intel Servers Using SysInfo][sysinfo_logs]
+- [Client guide -- Pulling Server Logs on Intel Servers Using SysInfo via UEFI][sysinfo_UEFI]
+- [Client guide -- Pulling Server Logs on Intel Servers Using SysInfo via Windows][sysinfo_Windows]
+- [Client guide -- Pulling Server Logs on Intel Servers Using SysInfo via Linux][sysinfo_Linux]
 
 ***
 
@@ -29,4 +32,8 @@ Testing
 [BMC]: https://github.com/kcox-ByteSpeed/Test_Intel_Documentation/wiki/Setup-BMC-Intel-Board
 [BIOS_S2600WF_UEFI]: https://github.com/kcox-ByteSpeed/Test_Intel_Documentation/wiki/Updating-BIOS-Firmware-on-Intel%C2%AE-Server-Board-S2600WF-Family
 [BIOS_M50CYP_UEFI]: https://github.com/kcox-ByteSpeed/Test_Intel_Documentation/wiki/Updating-the-BIOS-on-Intel%C2%AE-Server-Board-M50CYP-Family
+
 [sysinfo_logs]: https://github.com/kcox-ByteSpeed/Test_Intel_Documentation/wiki/Pulling-Server-Logs-on-Intel-Servers-Using-SysInfo
+[sysinfo_UEFI]: https://github.com/kcox-ByteSpeed/Test_Intel_Documentation/wiki/Pulling-Server-Logs-on-Intel-Servers-Using-SysInfo-%E2%80%93-UEFI-Environment
+[sysinfo_Windows]: https://github.com/kcox-ByteSpeed/Test_Intel_Documentation/wiki/Pulling-Server-Logs-on-Intel-Servers-Using-SysInfo-%E2%80%93-Windows-Environment
+[sysinfo_Linux]: https://github.com/kcox-ByteSpeed/Test_Intel_Documentation/wiki/Pulling-Server-Logs-on-Intel-Servers-Using-SysInfo-%E2%80%93-Linux-Environment
