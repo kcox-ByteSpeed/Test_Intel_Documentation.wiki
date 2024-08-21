@@ -1,0 +1,60 @@
+# Pulling Server Logs on Intel Servers Using SysInfo – Windows Environment
+## Overview
+> The Intel® Server Information Retrieval Utility (SysInfo) is a tool designed to collect system information from Intel® Server Boards and Intel® Server Systems. It is compatible with Windows environments and supports a wide range of Intel® server products. The information collected is recorded in various log files, useful for diagnostics, troubleshooting, and system management.
+
+> Watch the instructional video for steps on [using SysInfo in a Windows environment.][sysinfo_video]
+
+## Prerequisites
+- Supported Intel® Server Products: Confirm that your server is supported (e.g., Intel® Server System M50CYP Family).
+- Operating System Compatibility: Ensure the server is running Windows Server 2019/2022 or Windows 10.
+- Administrative Permissions: Ensure you have administrative rights on the Windows system.
+- Required Drivers: Ensure all necessary RAID drivers are installed.
+
+## Installation Instructions
+1. [Download the SysInfo Utility:][sysinfo_video]
+2. Prepare the Environment:
+    - Boot the server into Windows with Windows Management Instrumentation (WMI) enabled.
+    - Create a local directory (e.g., C:\sysinfo) and unzip the downloaded .zip file into this directory.
+
+3. Install the Driver:
+    - Navigate to Win_x64\Drivers and run install.bat to install the SMI driver.
+
+4. Run the Utility:
+- Navigate to Win_x64\Binaries and run sysinfo.exe as an administrator.
+- The collected data is saved in five log files (sysinfo_log.txt, RAID_NVRAMlog.txt, OS_Eventlog.txt, SATA_log.txt, PCI_log.txt) in the LogFiles folder.
+
+## Command Usage
+- Basic Command: sysinfo.exe
+- Non-Interactive Mode: sysinfo.exe -ni
+- SATA and PCI Information: sysinfo.exe -sata -pci
+
+## Removal Instructions
+1. Navigate to the directory where SysInfo was installed.
+2. Run uninstall.bat in the Win_x64\Drivers directory to uninstall the utility.
+
+## Log File Descriptions
+- Device_Manager_Log.txt: Logs detected hardware devices and their driver statuses.
+- Network_Configuration.txt: Documents the server's network settings, including IP addresses and VLAN configurations.
+- FRU_Data.txt: Stores Field Replaceable Unit (FRU) data, including serial numbers and part numbers.
+
+## Important Notes
+- Driver Certification: The memrwd.sys driver used by SysInfo to collect PCI/SATA information is not WHQL certified, which may lead to warnings during installation.
+
+
+## Sources
+- [Intel® Server BIOS Support Central][support_central]
+- [Sysinfo Video – Intel System Information Retrieval Utility][sysinfo_video]
+- [User Guide for Intel System Information Retrieval Utility (Sysinfo)][sysinfo_home]
+- [Server Information Retrieval Utility (SysInfo) for Intel® Server Boards and Intel® Server Systems Download][sysinfo_download]
+
+
+[support_central]:https://www.intel.com/content/www/us/en/support/articles/000088822/server-products.html
+[sysinfo_video]: https://www.intel.com/content/www/us/en/support/articles/000032842/server-products.html
+[sysinfo_home]: https://www.intel.com/content/www/us/en/support/articles/000023940/server-products/server-boards.html
+[sysinfo_download]: https://www.intel.com/content/www/us/en/download/765096/server-information-retrieval-utility-sysinfo-for-intel-server-boards-and-intel-server-systems.html?wapkw=%20Intel%20System%20Information%20Retrieval%20Utility%20(Sysinfo)
+
+## Revision History
+| Revision | Date       | Comments                                                                 | Author     |
+|----------|------------|--------------------------------------------------------------------------|------------|
+| 1.0      | 08/19/2024 | Initial release | Keegan Cox |
+| 1.1      | 08/21/2024 | Revisions | Keegan Cox |
