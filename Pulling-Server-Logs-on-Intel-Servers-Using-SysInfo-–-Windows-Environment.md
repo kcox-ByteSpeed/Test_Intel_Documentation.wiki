@@ -29,9 +29,11 @@
 - The collected data is saved in five log files (`sysinfo_log.txt`, `RAID_NVRAMlog.txt`, `OS_Eventlog.txt`, `SATA_log.txt`, `PCI_log.txt`) in the LogFiles folder.
 
 ## Command Usage
-- Basic Command: `sysinfo.exe`
-- Non-Interactive Mode: `sysinfo.exe -ni`
-- SATA and PCI Information: `sysinfo.exe -sata -pci`
+| Name                       | Command                     | Log Files Generated                                                                            |
+|----------------------------|-----------------------------|------------------------------------------------------------------------------------------------|
+| Basic Command              | `sysinfo.exe`               | `sysinfo_log.txt`, `OS_Eventlog.txt`, `RAID_NVRAMlog.txt`                                      |
+| Non-Interactive Mode       | `sysinfo.exe -ni`           | `sysinfo_log.txt`, `OS_Eventlog.txt`, `RAID_NVRAMlog.txt`                                      |
+| SATA and PCI Information   | `sysinfo.exe -sata -pci`    | `sysinfo_log.txt`, `SATA_log.txt`, `PCI_log.txt`, `OS_Eventlog.txt`                            |
 
 ## Removal Instructions
 1. Navigate to the directory where SysInfo was installed.
