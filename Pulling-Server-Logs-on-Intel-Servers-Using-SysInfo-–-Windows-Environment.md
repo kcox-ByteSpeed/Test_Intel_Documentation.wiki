@@ -2,7 +2,12 @@
 ## Overview
 > The Intel® Server Information Retrieval Utility (SysInfo) is a tool designed to collect system information from Intel® Server Boards and Intel® Server Systems. It is compatible with Windows environments and supports a wide range of Intel® server products. The information collected is recorded in various log files, useful for diagnostics, troubleshooting, and system management.
 
-> Watch the instructional video for steps on [using SysInfo in a Windows environment.][sysinfo_video]
+> Here is a video featuring the steps outlined below. Click the image to watch the video on YouTube:
+> <div align="left">
+>  <a href="https://youtu.be/C_oZMsJncYE" target="_blank">
+>    <img src="https://img.youtube.com/vi/C_oZMsJncYE/0.jpg" alt="Watch the video on YouTube">
+>  </a>
+> </div>
 
 ## Prerequisites
 - Supported Intel® Server Products: Confirm that your server is supported (e.g., Intel® Server System M50CYP Family).
