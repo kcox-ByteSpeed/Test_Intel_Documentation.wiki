@@ -10,10 +10,10 @@
 > </div>
 
 ## Prerequisites
-- Supported Intel® Server Products: Confirm that your server is supported (e.g., Intel® Server System M50CYP Family).
-- Operating System Compatibility: Ensure the server is running Windows Server 2019/2022 or Windows 10.
-- Administrative Permissions: Ensure you have administrative rights on the Windows system.
-- Required Drivers: Ensure all necessary RAID drivers are installed.
+- **Supported Intel® Server Products:** Confirm that your server is supported (e.g., Intel® Server System M50CYP Family and S2600WT Family).
+- **Operating System Compatibility:** Ensure the server is running Windows Server 2019/2022 or Windows 10/11.
+- **Administrative Permissions:** Ensure you have administrative rights on the Windows system.
+- **Required Drivers:** Ensure all necessary RAID drivers are installed (only if RAID logs are needed). 
 
 ## Installation Instructions
 1. [Download the SysInfo Utility:][sysinfo_video]
@@ -26,7 +26,8 @@
 
 4. Run the Utility:
 - Navigate to `C:\sysinfo\Win_x64\Binaries` and run `sysinfo.exe` as an **administrator.**
-- The collected data is saved in five log files (`sysinfo_log.txt`, `RAID_NVRAMlog.txt`, `OS_Eventlog.txt`, `SATA_log.txt`, `PCI_log.txt`) in the LogFiles folder.
+    > See [Command Usage](##command-usage) below for more information on flags and which logs are generated.
+- The collected data is saved in five log files (`sysinfo_log.txt`, `RAID_NVRAMlog.txt`, `OS_Eventlog.txt`, `SATA_log.txt`, `PCI_log.txt`) in the `LogFiles` folder.
 
 ## Command Usage
 | Name                       | Command                     | Log Files Generated                                                                            |
@@ -34,7 +35,7 @@
 | Basic Command              | `sysinfo.exe`               | `sysinfo_log.txt`, `OS_Eventlog.txt`, `RAID_NVRAMlog.txt`                                      |
 | Non-Interactive Mode       | `sysinfo.exe -ni`           | `sysinfo_log.txt`, `OS_Eventlog.txt`, `RAID_NVRAMlog.txt`                                      |
 | SATA and PCI Information   | `sysinfo.exe -sata -pci`    | `sysinfo_log.txt`, `SATA_log.txt`, `PCI_log.txt`, `OS_Eventlog.txt`                            |
-
+> **Note:** `RAID_NVRAMlog.txt` will only generate with the proper RAID drivers installed... On intel systems, it is easier to get RAID information through RAID web console 3 (RWC3).
 
 ## Log File Descriptions
 - **sysinfo_log.txt:** Captures comprehensive platform and system information, including platform firmware inventory, sensor data records, BMC settings (e.g., SEL, user, LAN, SOL, power restore, and channel settings), SMBIOS types (1, 2, and 3), memory, processor, SATA, IDE/SCI, hard drive, operating system information, device manager information, BIOS settings, and the list of installed software.
