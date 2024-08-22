@@ -25,8 +25,8 @@
     - Navigate to `C:\sysinfo\Win_x64\Drivers` and run `install.bat` to install the SMI driver.
 
 4. Run the Utility:
-- Navigate to `C:\sysinfo\Win_x64\Binaries` and run `sysinfo.exe` as an **administrator.**
-- The collected data is saved in five log files (`sysinfo_log.txt`, `RAID_NVRAMlog.txt`, `OS_Eventlog.txt`, `SATA_log.txt`, `PCI_log.txt`) in the LogFiles folder.
+    - Navigate to `C:\sysinfo\Win_x64\Binaries` and run `sysinfo.exe` as an **administrator.**
+    - The collected data is saved in five log files (`sysinfo_log.txt`, `RAID_NVRAMlog.txt`, `OS_Eventlog.txt`, `SATA_log.txt`, `PCI_log.txt`) in the LogFiles folder.
 
 ## Command Usage
 | Name                       | Command                     | Log Files Generated                                                                            |
