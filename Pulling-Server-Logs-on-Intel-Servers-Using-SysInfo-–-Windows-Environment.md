@@ -18,15 +18,15 @@
 ## Installation Instructions
 1. [Download the SysInfo Utility:][sysinfo_video]
 2. Prepare the Environment:
-    - Boot the server into Windows with Windows Management Instrumentation (WMI) enabled.
+    - Boot the server into Windows with Windows Management Instrumentation (WMI) enabled (typically enabled by default).
     - Create a local directory (e.g., `C:\sysinfo`) and unzip the downloaded .zip file into this directory.
 
 3. Install the Driver:
     - Navigate to `C:\sysinfo\Win_x64\Drivers` and run `install.bat` to install the SMI driver.
 
 4. Run the Utility:
-    - Navigate to `C:\sysinfo\Win_x64\Binaries` and run `sysinfo.exe` as an **administrator.**
-    - The collected data is saved in five log files (`sysinfo_log.txt`, `RAID_NVRAMlog.txt`, `OS_Eventlog.txt`, `SATA_log.txt`, `PCI_log.txt`) in the LogFiles folder.
+- Navigate to `C:\sysinfo\Win_x64\Binaries` and run `sysinfo.exe` as an **administrator.**
+- The collected data is saved in five log files (`sysinfo_log.txt`, `RAID_NVRAMlog.txt`, `OS_Eventlog.txt`, `SATA_log.txt`, `PCI_log.txt`) in the LogFiles folder.
 
 ## Command Usage
 | Name                       | Command                     | Log Files Generated                                                                            |
@@ -35,9 +35,6 @@
 | Non-Interactive Mode       | `sysinfo.exe -ni`           | `sysinfo_log.txt`, `OS_Eventlog.txt`, `RAID_NVRAMlog.txt`                                      |
 | SATA and PCI Information   | `sysinfo.exe -sata -pci`    | `sysinfo_log.txt`, `SATA_log.txt`, `PCI_log.txt`, `OS_Eventlog.txt`                            |
 
-## Removal Instructions
-1. Navigate to the directory where SysInfo was installed.
-2. Run `uninstall.bat` in the `Win_x64\Drivers` directory to uninstall the utility.
 
 ## Log File Descriptions
 - **sysinfo_log.txt:** Captures comprehensive platform and system information, including platform firmware inventory, sensor data records, BMC settings (e.g., SEL, user, LAN, SOL, power restore, and channel settings), SMBIOS types (1, 2, and 3), memory, processor, SATA, IDE/SCI, hard drive, operating system information, device manager information, BIOS settings, and the list of installed software.
@@ -48,6 +45,10 @@
 
 ## Important Notes
 - Driver Certification: The `memrwd.sys` driver used by SysInfo to collect PCI/SATA information is not WHQL certified, which may lead to warnings during installation.
+
+## Removal Instructions
+1. Navigate to the directory where SysInfo was installed.
+2. Run `uninstall.bat` in the `Win_x64\Drivers` directory to uninstall the utility.
 
 ## Sources
 - [Intel® Server BIOS Support Central][support_central]
@@ -67,3 +68,4 @@
 | 1.0      | 08/19/2024 | Initial release | Keegan Cox |
 | 1.1      | 08/21/2024 | Revisions | Keegan Cox |
 | 1.2      | 08/22/2024 | Added Media hosted on YouTube | Keegan Cox |
+| 1.3      | 08/22/2024 | Reviewed and revised | Keegan Cox |
