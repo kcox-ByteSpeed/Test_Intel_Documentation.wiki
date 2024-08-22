@@ -30,11 +30,11 @@
 - The collected data is saved in five log files (`sysinfo_log.txt`, `RAID_NVRAMlog.txt`, `OS_Eventlog.txt`, `SATA_log.txt`, `PCI_log.txt`) in the `LogFiles` folder.
 
 ## Command Usage
-| Name                       | Command                     | Log Files Generated                                                                            |
-|----------------------------|-----------------------------|------------------------------------------------------------------------------------------------|
-| Basic Command              | `sysinfo.exe`               | `sysinfo_log.txt`, `OS_Eventlog.txt`, `RAID_NVRAMlog.txt`                                      |
-| Non-Interactive Mode       | `sysinfo.exe -ni`           | `sysinfo_log.txt`, `OS_Eventlog.txt`, `RAID_NVRAMlog.txt`                                      |
-| SATA and PCI Information   | `sysinfo.exe -sata -pci`    | `sysinfo_log.txt`, `SATA_log.txt`, `PCI_log.txt`, `OS_Eventlog.txt`                            |
+| Name                       | Command                           | Log Files Generated                                                                            |
+|----------------------------|-----------------------------------|------------------------------------------------------------------------------------------------|
+| Basic Command              | `sysinfo.exe`                     | `sysinfo_log.txt`, `OS_Eventlog.txt`, `RAID_NVRAMlog.txt`                                      |
+| Non-Interactive Mode       | `sysinfo.exe -ni`                 | `sysinfo_log.txt`, `OS_Eventlog.txt`, `RAID_NVRAMlog.txt`                                      |
+| SATA and PCI Information   | `sysinfo.exe -sata -pci`          | `sysinfo_log.txt`, `SATA_log.txt`, `PCI_log.txt`, `OS_Eventlog.txt`                            |
 > **Note:** `RAID_NVRAMlog.txt` will only generate with the proper RAID drivers installed... On intel systems, it is easier to get RAID information through RAID web console 3 (RWC3).
 
 ## Log File Descriptions
