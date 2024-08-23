@@ -114,4 +114,4 @@
 | 1.1      | 08/14/2024 | Added media and proofed process | Keegan Cox |
 | 1.2      | 08/14/2024 | Revised process accounting for SDR and FRU update | Keegan Cox |
 | 1.3      | 08/16/2024 | Updated instructions for specific OS and added details | Keegan Cox |
-| 1.3      | 08/16/2024 | Reviewed by Matt | Keegan Cox |
+| 1.3      | 08/23/2024 | Reviewed by Matt | Keegan Cox |
