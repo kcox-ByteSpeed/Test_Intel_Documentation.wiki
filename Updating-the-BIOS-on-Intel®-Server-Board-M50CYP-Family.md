@@ -9,6 +9,8 @@
 >  </a>
 > </div>
 
+> **Note:** This update procedure will work for any Intel Server boards (version numbers will vary). 
+
 ***
 
 ## Prerequisites
@@ -31,9 +33,13 @@
 > Verify the integrity of the downloaded file using the SHA256 checksum on the site
 
 ## Important Notes
-- Update Order: It is recommended to first update to firmware version `R01.01.0008` before proceeding to `R01.01.0009`
-- Recovery Parameters: Use the `-recovery` parameter when updating certain firmware components, especially when dealing with specific System Volume Numbers (SVN)
-- Downgrade Restrictions: Downgrading BIOS or BMC firmware is generally not recommended and may require special procedures, including setting the PCH or BMC SVN Bypass jumper
+- **Update Order:** It is recommended to first update to firmware version `R01.01.0008` before proceeding to `R01.01.0009`
+- **Optional Recovery Parameters:** Use the `-recovery` parameter when updating certain firmware components, especially when dealing with specific System Volume Numbers (SVN)
+- **Downgrade Restrictions:** Downgrading BIOS or BMC firmware is generally not recommended and may require special procedures, including setting the PCH or BMC SVN Bypass jumper
+
+## Warnings
+- **Do Not Interrupt:** Interrupting the update process can render your system inoperable
+- **Do Not Downgrade:** Avoid downgrading the system software as it may also cause system failure
 
 ## Step-by-Step Instructions
 1. Prepare the USB Flash Drive
@@ -46,7 +52,7 @@
 2. Boot into UEFI Shell
     - Reboot the server and rapidly pressing <KBD>F6</KBD> during POST to access the Boot Menu
     - Select UEFI Internal Shell
-> Alternatively, enter the Boot Menu through the BIOS by rapidly pressing <KBD>F6</KBD> during POST. Then select Boot Manager.
+> Alternatively, enter the Boot Menu through the BIOS by rapidly pressing <KBD>F2</KBD> during POST. Then select Boot Manager.
 
 3. Execute the Update
     - The update process will typically start automatically by executing the Startup.nsh script located on your USB drive
@@ -59,27 +65,37 @@
     - The update process will begin automatically. 
     - Partway through, you will be prompted to select an option (1-5). Choose <KBD>3</KBD>, then press <KBD>N</KBD> for the following questions
     - **Do not interrupt or power off the system once the update process begins.** The screen will remain off, and the ID LED will turn solid blue during the update
-    - The system will reboot automatically after the update is complete, which may take approximately 12 minutes
+    - The system will reboot automatically after the update is complete, which may take approximately 20 minutes
     - Remove the USB **after** the update is complete
 
-4. Post-Update Verification
-    - After the update and reboot, press <KBD>F2</KBD> during POST to access the BIOS Setup Utility
-    - Verify the BIOS revision matches the updated version on the home page of the BIOS
-    - Navigate to `SERVER MANAGEMENT > SYSTEM INFORMATION` to verify the BMC, ME, SDR, and CPLD firmware revisions
+4. Reset BIOS settings
+    - Boot into the BIOS by rapidly pressing <kbd>f2</kbd> during the boot sequence
+    - Navigate to `Main` and press <kbd>enter</kbd>
+        - Ensure `Quiet Boot` is set to `Disabled`
+        - Press <kbd>esc</kbd>
+    - Navigate to `Advanced` > `Processor Configuration`
+        - Ensure `Intel Virtualization Technology` (Intel VT) is `enabled` 
+    - Check any other custom BIOS settings
+    - Press <kbd>f10</kbd> to save changes and exit after verifying the update (see step 5 below)
 
-> Alternatively:
-> - View version numbers through the `Integrated BMC Web Console` if you set up the BMC
-> - Or boot into the EFI shell and run `sysfwupdt.efi -i` to verify the active firmware versions
+> Following these instructions will help ensure a successful BIOS and firmware update on the Intel® Server Board M50CYP Family. Always refer to the included release notes for detailed information on any known issues and additional guidance.
+
+
+5. Post-Update Verification
+    > Version numbers for all components can be found on the [download page][intel] under `Detailed Description`
+    - After the update and reboot, press <KBD>F2</KBD> during POST to access the BIOS Setup Utility
+    - Verify the BIOS revision matches the updated version at the top of the BIOS home screen
+    - Navigate to `SERVER MANAGEMENT > SYSTEM INFORMATION` to verify the BMC, ME, SDR, and CPLD firmware revisions
+    - Press <kbd>f10</kbd> to save changes and exit
+
+        > Alternatively:
+        > - View version numbers through the `Integrated BMC Web Console` if you set up the BMC
+        > - Boot into the EFI shell and run `sysfwupdt.efi -i` to verify the active firmware versions
 
 ## Special Procedures
 - Custom BIOS Update: If updating to a custom BIOS file (`R01010008_CAPSULE_ITK.cap`), first run the standard update procedure using Startup.nsh. After completion, flash the custom BIOS using the `UpdBIOS_CYP_CAP.nsh` script.
 - Re-flashing Specific Components: After the initial update, individual components can be updated using specific scripts like `UpdBIOS_CYP.nsh`, `UpdCPLD_CYP.nsh`, etc. Ensure the system has been initially updated before using these standalone scripts.
 
-## Warnings
-- **Do Not Interrupt:** Interrupting the update process can render your system inoperable
-- **Do Not Downgrade:** Avoid downgrading the system software as it may also cause system failure
-
-> Following these instructions will help ensure a successful BIOS and firmware update on the Intel® Server Board M50CYP Family. Always refer to the included release notes for detailed information on any known issues and additional guidance.
 
 ## Sources
 - [Intel Download Center][intel]
@@ -91,7 +107,6 @@
 [efi-shell]: https://thetechylife.com/how-do-i-boot-from-usb-with-efi-shell/
 
 
-
 ## Revision History
 | Revision | Date       | Comments                                                                 | Author     |
 |----------|------------|--------------------------------------------------------------------------|------------|
@@ -99,3 +114,4 @@
 | 1.1      | 08/14/2024 | Added media and proofed process | Keegan Cox |
 | 1.2      | 08/14/2024 | Revised process accounting for SDR and FRU update | Keegan Cox |
 | 1.3      | 08/16/2024 | Updated instructions for specific OS and added details | Keegan Cox |
+| 1.3      | 08/16/2024 | Reviewed by Matt | Keegan Cox |
