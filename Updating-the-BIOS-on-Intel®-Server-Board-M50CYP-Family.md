@@ -64,12 +64,12 @@
 
 4. Post-Update Verification
     - After the update and reboot, press <KBD>F2</KBD> during POST to access the BIOS Setup Utility
-    - Verify the BIOS revision matches the updated version
+    - Verify the BIOS revision matches the updated version on the home page of the BIOS
     - Navigate to `SERVER MANAGEMENT > SYSTEM INFORMATION` to verify the BMC, ME, SDR, and CPLD firmware revisions
 
 > Alternatively:
 > - View version numbers through the `Integrated BMC Web Console` if you set up the BMC
-> - Boot into the EFI shell and run `sysfwupdt.efi -i` to verify the active firmware versions
+> - Or boot into the EFI shell and run `sysfwupdt.efi -i` to verify the active firmware versions
 
 ## Special Procedures
 - Custom BIOS Update: If updating to a custom BIOS file (`R01010008_CAPSULE_ITK.cap`), first run the standard update procedure using Startup.nsh. After completion, flash the custom BIOS using the `UpdBIOS_CYP_CAP.nsh` script.
