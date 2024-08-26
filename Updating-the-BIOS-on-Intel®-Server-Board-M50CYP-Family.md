@@ -45,7 +45,7 @@
 1. Prepare the USB Flash Drive
     - Unzip the contents of the downloaded update package
     - Copy all files to the root directory of a USB flash drive formatted with the `FAT32` file system
-    - Insert the USB flash drive into any available USB port on the server
+    - Insert the USB flash drive into any available USB port on the **back of the server**
 
 > [Download BIOS and Firmware Update Package][intel]
 
