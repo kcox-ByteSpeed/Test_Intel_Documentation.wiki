@@ -2,7 +2,7 @@
 
 > This tutorial provides step-by-step instructions to update the BIOS and firmware of the `Intel® Server Board M50CYP Family` using the uEFI System Update Package (SUP). The procedure described here applies to version `R01.01.0009` and will generally work for later versions. Read documentation on [Intel's site][intel] to ensure you meet the prerequisites and follow the instructions carefully to avoid any issues during the update process.
 
-> Here is a video featuring the steps outlined below. Click the image to watch the video on YouTube:
+> Here is a video featuring the steps outlined below. **Note:** The video may not match actual version numbers and is meant to be a general outline. More specific details can be found below. Click the image to watch the video on YouTube:
 > <div align="left">
 >  <a href="https://youtu.be/NiNJuqm8suQ" target="_blank">
 >    <img src="https://img.youtube.com/vi/NiNJuqm8suQ/0.jpg" alt="Watch the video on YouTube">
@@ -15,18 +15,18 @@
 
 ## Prerequisites
 1. Hardware Requirements:
-    - Intel® Server Board M50CYP Family
-    - A USB flash drive (formatted to FAT32)
+    - Intel® Server Board `M50CYP Family`
+    - A USB flash drive (formatted to `FAT32`)
 
 2. Current System Software Stack:
-    - System BIOS: R01.01.0008
-    - ME Firmware: 04.04.04.301
-    - BMC Firmware: 2.91.8a19dcde
-    - FRUSDR: 0.46
-    - Pmem: 2.2.0.1553
-    - CPLD: v4P9
+    - System BIOS: `R01.01.0008`
+    - ME Firmware: `04.04.04.301`
+    - BMC Firmware: `2.91.8a19dcde`
+    - FRUSDR: `0.46`
+    - Pmem: `2.2.0.1553`
+    - CPLD: `v4P9`
 
-> Ensure that your current system software stack matches these versions before proceeding. Failure to meet these requirements may result in an unsuccessful update. Refer to [Intel's site][intel] for recommended software versions for updates beyond `R01.01.0009`
+> Ensure that your current system software stack matches these versions before proceeding. Failure to meet these requirements may result in an unsuccessful update. Refer to [Intel's site][intel] for recommended software versions for updates beyond `R01.01.0009`.
 
 3. Software Downloads:
     - Download the BIOS and Firmware Update Package: [M50CYP_EFI_BIOSR01.01.0009_X.zip][intel] from the Intel website
@@ -69,14 +69,14 @@
     - Remove the USB **after** the update is complete
 
 4. Reset BIOS settings
-    - Boot into the BIOS by rapidly pressing <kbd>f2</kbd> during the boot sequence
+    - Boot into the BIOS by rapidly pressing <kbd>F2</kbd> during the boot sequence
     - Navigate to `Main` and press <kbd>enter</kbd>
         - Ensure `Quiet Boot` is set to `Disabled`
         - Press <kbd>esc</kbd>
     - Navigate to `Advanced` > `Processor Configuration`
         - Ensure `Intel Virtualization Technology` (Intel VT) is `enabled` 
     - Check any other custom BIOS settings
-    - Press <kbd>f10</kbd> to save changes and exit after verifying the update (see step 5 below)
+    - Press <kbd>F10</kbd> to save changes and exit **after verifying the update** (see step 5 below)
 
 > Following these instructions will help ensure a successful BIOS and firmware update on the Intel® Server Board M50CYP Family. Always refer to the included release notes for detailed information on any known issues and additional guidance.
 
@@ -86,11 +86,11 @@
     - After the update and reboot, press <KBD>F2</KBD> during POST to access the BIOS Setup Utility
     - Verify the BIOS revision matches the updated version at the top of the BIOS home screen
     - Navigate to `SERVER MANAGEMENT > SYSTEM INFORMATION` to verify the BMC, ME, SDR, and CPLD firmware revisions
-    - Press <kbd>f10</kbd> to save changes and exit
+    - Press <kbd>F10</kbd> to save changes and exit
 
         > Alternatively:
-        > - View version numbers through the `Integrated BMC Web Console` if you set up the BMC
-        > - Boot into the EFI shell and run `sysfwupdt.efi -i` to verify the active firmware versions
+        > - View version numbers through the `Integrated BMC Web Console` if you set up remote management through the BMC
+        > - Or Boot into the EFI shell and run `sysfwupdt.efi -i` to verify the active firmware versions
 
 ## Special Procedures
 - Custom BIOS Update: If updating to a custom BIOS file (`R01010008_CAPSULE_ITK.cap`), first run the standard update procedure using Startup.nsh. After completion, flash the custom BIOS using the `UpdBIOS_CYP_CAP.nsh` script.
