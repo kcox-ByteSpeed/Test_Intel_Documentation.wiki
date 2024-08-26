@@ -15,6 +15,7 @@
 
 - **Physical Access to the Server:** You will need to connect peripherals (mouse, keyboard, monitor) to the server and access the physical ports.
 - **Network Information:** Have the **IP address**, **subnet mask**, and **gateway** information ready if you plan to use static IP configuration.
+- **User Information** Have a **username** and a **password** ready for accessing the BMC. 
 - **Admin Privileges:** You should have administrative privileges to make changes to the server’s UEFI settings.
 - **Ethernet Cable:** Ensure you have an Ethernet cable to connect the server to your network via the management port.
 - **Web Browser:** Access to a web browser on a device connected to the **same network as the server** for final BMC access.
@@ -37,13 +38,14 @@
 
 ## 3. Configuring BMC Network Settings
 1. Dedicated Management LAN Configuration:
-    > Enables `remote management` over the dedicated management port
+    > Enables `remote management` over the dedicated management port. 
+    > This offers availability to the remote management console but does not include a redundant failover path.
+
     - Enter your network information under `Dedicated Management LAN Configuration`:
         - Set a static or dynamic IPv4 address (Static is recommended for most applications)
         - Enter the subnet mask
         - Enter the gateway
-        > Record network information for later use
-    - Plug an Ethernet cable into the management port of the server
+    - Plug an Ethernet cable into the [management port of the server](#m50cyp)
         - There is a mgmt label next to the port
 
 2. (Optional) Baseboard LAN Configuration:
@@ -82,3 +84,10 @@
     - Open a web browser from a machine connected to the same network as the `Dedicated Management LAN Configuration IP` address you set in step [3.1](#3-configuring-bmc-network-settings)
     - Navigate to the IP address you set during configuration (Eg. `https://192.168.15.5` )
     - Enter the username and password you created to access the BMC and manage your system remotely
+
+
+## Revision History
+| Revision | Date       | Comments                                                                 | Author     |
+|----------|------------|--------------------------------------------------------------------------|------------|
+| 1.0      | 08/19/2024 | Initial release | Keegan Cox |
+| 1.1      | 08/26/2024 | Revisions | Keegan Cox |
