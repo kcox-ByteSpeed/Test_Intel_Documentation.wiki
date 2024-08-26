@@ -37,6 +37,7 @@
 
 ## 3. Configuring BMC Network Settings
 1. Dedicated Management LAN Configuration:
+    > Enables `remote management` over the dedicated management port
     - Enter your network information under `Dedicated Management LAN Configuration`:
         - Set a static or dynamic IPv4 address (Static is recommended for most applications)
         - Enter the subnet mask
@@ -45,12 +46,19 @@
     - Plug an Ethernet cable into the management port of the server
         - There is a mgmt label next to the port
 
-![](https://github.com/kcox-ByteSpeed/Test_Intel_Documentation/blob/main/Images/BMC_Management_Port.png)
-
 2. (Optional) Baseboard LAN Configuration:
+    > Enables `remote management` over the onboard ethernet NICs that share the port with other host traffic.
+    > This offers greater redundancy because the host can fail over between the two onboard ethernet NICs; however,
+    > host traffic can bottleneck remote management traffic, causing a denial of service to the remote management console.
+
     - If desired, navigate to Baseboard LAN Configuration to set up another network address
     - This will enable remote management over the onboard Ethernet NIC
 
+## M50CYP
+![](https://github.com/kcox-ByteSpeed/Test_Intel_Documentation/blob/main/Images/BMC_Management_Port.png)
+
+## S2600WF
+![](https://github.com/kcox-ByteSpeed/Test_Intel_Documentation/blob/main/Images/S2600WF_Management_Port.png)
 
 ## 4. User Configuration
 1. At the top of the page, navigate to User Configuration and press <KBD>Enter</KBD>:
