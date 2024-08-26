@@ -20,23 +20,25 @@
 - **Ethernet Cable:** Ensure you have an Ethernet cable to connect the server to your network via the management port.
 - **Web Browser:** Access to a web browser on a device connected to the **same network as the server** for final BMC access.
 
-## 1. Initial Setup
+## 1. Entering Setup and Navigating the BIOS
 1. Connect Hardware:
     - Plug in a mouse, keyboard, and monitor to your server.
+
 2. Restart the Server:
-    - Power on or restart the server.
+    > Migrate VMs and put the server in maintenance mode if necessary
+    - Power on or restart the server
+
+3. Access BIOS
     - During boot, rapidly press <KBD>F2</KBD> to enter the System Setup.
-
-## 2. Entering UEFI and Navigating
-1. Access UEFI:
     - Once in UEFI, use the arrow keys to navigate
-2. Navigate to Server Management and press <KBD>Enter</KBD>
 
-3. Configure BMC LAN:
+4. Navigate to `Server Management` and press <KBD>Enter</KBD>
+
+5. Configure BMC LAN:
     - Navigate to the bottom of the page to `BMC LAN Configuration` and press <KBD>Enter</KBD>
 
 
-## 3. Configuring BMC Network Settings
+## 2. Configuring BMC Network Settings
 1. Dedicated Management LAN Configuration:
     > Enables `remote management` over the dedicated management port. 
     > This offers availability to the remote management console but does not include a redundant failover path.
@@ -62,7 +64,7 @@
 ## S2600WF
 ![](https://github.com/kcox-ByteSpeed/Test_Intel_Documentation/blob/main/Images/S2600WF_Management_Port.png)
 
-## 4. User Configuration
+## 3. User Configuration
 1. At the top of the page, navigate to User Configuration and press <KBD>Enter</KBD>:
 
 2. Set Privileges for User2:
@@ -81,7 +83,7 @@
 
 2. Access the BMC:
     - Ensure the management port is connected to your network via Ethernet
-    - Open a web browser from a machine connected to the same network as the `Dedicated Management LAN Configuration IP` address you set in step [3.1](#3-configuring-bmc-network-settings)
+    - Open a web browser from a machine connected to the same network as the `Dedicated Management LAN Configuration IP` address you set in step [3.1](#2-configuring-bmc-network-settings)
     - Navigate to the IP address you set during configuration (Eg. `https://192.168.15.5` )
     - Enter the username and password you created to access the BMC and manage your system remotely
 
