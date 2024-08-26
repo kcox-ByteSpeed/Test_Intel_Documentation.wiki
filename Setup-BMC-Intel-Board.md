@@ -83,7 +83,7 @@
 
 2. Access the BMC:
     - Ensure the management port is connected to your network via Ethernet
-    - Open a web browser from a machine connected to the same network as the `Dedicated Management LAN Configuration IP` address you set in step [3.1](#2-configuring-bmc-network-settings)
+    - Open a web browser from a machine connected to the same network as the `Dedicated Management LAN Configuration IP` address you set in step [2.1](#2-configuring-bmc-network-settings)
     - Navigate to the IP address you set during configuration (Eg. `https://192.168.15.5` )
     - Enter the username and password you created to access the BMC and manage your system remotely
 
