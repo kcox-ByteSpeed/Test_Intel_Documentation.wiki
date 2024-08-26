@@ -75,6 +75,7 @@
     - Navigate to `Advanced` > `Processor Configuration`
         - Ensure `Intel Virtualization Technology` (Intel VT) is `enabled` 
     - Check any other custom BIOS settings
+    > If running VMWare disable `Memory Mapped I/O above 4GB` under `Advanced > PCI Configuration` 
     - Press <kbd>F10</kbd> to save changes and exit **after verifying the update** (see step 5 below)
 
 > Following these instructions will help ensure a successful BIOS and firmware update on the Intel® Server Board S2066WF Family. Always refer to the included release notes for detailed information on any known issues and additional guidance.
