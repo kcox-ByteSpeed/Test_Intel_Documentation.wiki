@@ -13,7 +13,7 @@
 6. **Check for Firmware Updates:** Outdated firmware can cause or fail to report degraded PSU states properly. Verify that the PSU and server firmware are up to date, and apply any necessary updates.
 
 7. **Test with a Known Good PSU:** Swap the suspect PSU with a known good unit to determine if the issue is with the PSU itself or another component.
-8. **Bypass the UPS:** If the server is connected to a UPS, temporarily plug the PSU directly into a wall receptacle to rule out issues caused by the UPS.
+8. **Bypass the UPS:** If the server is connected to a UPS, temporarily plug the PSU directly into a wall receptacle to rule out [issues caused by the UPS][UPS_Recommendation]. 
 9. **Replace Faulty Components:** If a PSU repeatedly fails or indicates a fault even after reseating and updates, replace it to prevent potential damage to the server and other components.
 
 10. Monitor for Recurrence: After taking corrective actions, monitor the PSU status and server operation for any recurrence of issues.
@@ -56,8 +56,10 @@ OTP is triggered when the PSU detects temperatures beyond safe operating limits,
 
 ## Sources
 - [Troubleshooting PSU -- LED Status indicator][PSU_Status_Indicators]
+- [Understanding UPS Types and Their Impact on High Performance PSUs][UPS_Recommendation]
 
 [PSU_Status_Indicators]: https://www.intel.com/content/dam/support/us/en/documents/server-products/server-boards/m20ntp1ur-1u-tps.pdf
+[UPS_Recommendation]: https://github.com/kcox-ByteSpeed/Test_Intel_Documentation/wiki/Understanding-UPS-Types-and-Their-Impact-on-High%E2%80%90Performance-PSUs
 
 ## Revision History
 | Revision | Date       | Comments                                                                 | Author     |
