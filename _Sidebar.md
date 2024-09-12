@@ -29,6 +29,7 @@
 <Details clsoed> 
     <summary> <h2>AMD</h2> </summary>
 In development...
+https://github.com/kcox-ByteSpeed/Test_Intel_Documentation/wiki/Creating-a-Custom-Fan-Profile-for-ASUS-Server-Chassis-via-ASMB11%E2%80%90iKVM
 
 ***
 
