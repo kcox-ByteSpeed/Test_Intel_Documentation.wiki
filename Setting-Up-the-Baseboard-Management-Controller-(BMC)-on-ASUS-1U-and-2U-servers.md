@@ -93,7 +93,7 @@
     - Press <KBD>f10</KBD> to save changes and exit. 
     - Confirm if necessary
 
-### Step 3: Access ASMB11-iKVM via a Web Browser
+### Step 3: Access ASMB11-iKVM via Web Browser
 1. Open the Web Browser:
     - On a device connected to the same network, open a web browser and enter the IP address you configured in the BIOS settings.
 
