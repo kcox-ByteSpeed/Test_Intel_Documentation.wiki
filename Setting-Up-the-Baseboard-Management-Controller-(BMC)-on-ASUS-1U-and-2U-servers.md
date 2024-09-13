@@ -128,7 +128,7 @@
 2. Create New User Accounts:
     - Click on the User tile you want to edit.
 
-    ![](https://github.com/kcox-ByteSpeed/Test_Intel_Documentation/blob/main/Images/ASUS/Setup_BMC/6-ClickOnUserManagement.png)
+    ![](https://github.com/kcox-ByteSpeed/Test_Intel_Documentation/blob/main/Images/ASUS/Setup_BMC/7-ClickOnAUser.png)
 
     - Add new user accounts as needed.
     - Usernames are case sensitive 
