@@ -15,7 +15,7 @@
 ***
 
 ## Important Notes ⚠️
-- ‼️ **Security:** After the initial login, it is critical to change the default passwords for the admin and Administrator accounts.
+- **Security:** After the initial login, it is critical to change the default passwords for the admin and Administrator accounts.
 - **IP Configuration:** For ease of management, consider assigning a static IP address to the BMC.
 - **Network Ports:** Ensure your network firewall allows the following ports to enable BMC functionality:
     - Port 623 (IPMI)
