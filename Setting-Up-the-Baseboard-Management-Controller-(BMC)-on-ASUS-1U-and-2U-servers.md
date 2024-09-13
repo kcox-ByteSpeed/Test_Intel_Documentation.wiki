@@ -10,7 +10,7 @@
     - A network cable for connecting the BMC.
 
 2. Software Requirements:
-    - Compatible web browser: Firefox, Chrome, Edge, or Safari.
+    - Compatible web browsers: Firefox, Chrome, or Edge.
 
 ***
 
@@ -44,9 +44,9 @@
 1. Enter the BIOS
     - Connect a monitor and keyboard to the server
     - Power cycle the server
-    - During post rappidly press <KBD>Delete<KBD> to enter BIOS
+    - During post rapidly press <KBD>Delete</KBD> to enter BIOS
 
-2. Enter BMC network Configuratoin Settings
+2. Enter BMC network Configuration Settings
     - Navigate to the `Server MGMT` tab 
     - Press <KBD>Enter</KBD> on `BMC Network Configuration`
 
@@ -54,10 +54,10 @@
 
 3. (Option 1) Dedicated Management LAN Configuration (DM_LAN):
     > This configuration enables remote management over the `dedicated management port (DM_LAN)`.
-    > It provides dedicated lights out management but does not offer a redundant failover path.
+    > It provides dedicated lights-out management but does not offer a redundant failover path.
 
     Steps:
-    - Set `Configuratoin Address Source` to `Static` 
+    - Set `Configuration Address Source` to `Static` 
     - Enter your network information under `DM_LAN` configuration:
         - Set a static or dynamic IPv4 address (Static is recommended for most applications).
         - Enter the subnet mask.
@@ -68,11 +68,11 @@
     ![](https://github.com/kcox-ByteSpeed/Test_Intel_Documentation/blob/main/Images/ASUS/Setup_BMC/2-1-DM_LAN.png)
 
 4. (Option 2) Shared LAN Configuration:
-    > Enables remote management over the onboard Ethernet NICs that shares the port with other host traffic.
+    > Enables remote management over the onboard Ethernet NICs, which shares the port with other host traffic.
     > This configuration offers greater redundancy because the host can fail over between the onboard Ethernet NICs; however, host traffic can bottleneck remote management traffic, potentially causing a denial of service to the remote management console.
 
     Steps:
-    - Set `Configuratoin Address Source` to `Static` 
+    - Set `Configuration Address Source` to `Static` 
     - Enter your network information under `Shared LAN` configuration:
         - Set a static or dynamic IPv4 address (Static is recommended for most applications).
         - Enter the subnet mask.
@@ -117,7 +117,7 @@
 
 ### Step 4: Create User Accounts
 1. Navigate to User Management:
-    - After logging in, on the left hand pane, navigate to Settings
+    - After logging in, on the left-hand pane, navigate to Settings
 
     ![](https://github.com/kcox-ByteSpeed/Test_Intel_Documentation/blob/main/Images/ASUS/Setup_BMC/5-ClickOnSettings.png)
 
