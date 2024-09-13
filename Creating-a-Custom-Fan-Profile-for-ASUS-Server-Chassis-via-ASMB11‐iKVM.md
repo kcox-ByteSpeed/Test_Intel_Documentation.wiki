@@ -13,7 +13,7 @@
     - Ensure that the ASMB11-iKVM interface is connected to your server and configured correctly for remote access.
 
 2. Log Into the Remote Management console
-    - Access the ASMB11-iKVM interface through your web browser using the server's IP address. 
+    - Access the ASMB11-iKVM interface through your web browser using the BMC's IP address. 
     - Enter your login credentials to access the dashboard.
 ![](https://github.com/kcox-ByteSpeed/Test_Intel_Documentation/blob/main/Images/ASUS/Fan_Profile_Adjustment/Final/Login.png)
 
