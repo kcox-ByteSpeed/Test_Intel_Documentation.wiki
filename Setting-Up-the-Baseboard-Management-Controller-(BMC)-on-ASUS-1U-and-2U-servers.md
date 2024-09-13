@@ -36,6 +36,10 @@
 
     ![](https://github.com/kcox-ByteSpeed/Test_Intel_Documentation/blob/main/Images/ASUS/Setup_BMC/2U_Ports.png)
 
+    *ASUS 1U Server:*
+
+    ![](https://github.com/kcox-ByteSpeed/Test_Intel_Documentation/blob/main/Images/ASUS/Setup_BMC/1U_Ports.png)
+
 ### Step 2: Configure BMC Network Settings in the BIOS
 1. Enter the BIOS
     - Connect a monitor and keyboard to the server
