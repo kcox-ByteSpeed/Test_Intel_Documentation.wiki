@@ -15,7 +15,7 @@
 ***
 
 ## Important Notes ⚠️
-- ‼️ **Security:** After the initial login, it is critical to change the default passwords for the admin and Administrator accounts. ‼️
+- ‼️ **Security:** After the initial login, it is critical to change the default passwords for the admin and Administrator accounts.
 - **IP Configuration:** For ease of management, consider assigning a static IP address to the BMC.
 - **Network Ports:** Ensure your network firewall allows the following ports to enable BMC functionality:
     - Port 623 (IPMI)
@@ -30,8 +30,11 @@
 1. Attach the Network Cable
     - Connect the network cable to the Dedicated Management Port or the Shared Ethernet Port on the server.
     - Ensure the other end of the cable is connected to your network, either directly or through a network switch/router.
+    
 
-![](image of back of 1U and 2U ASUS servers)
+    *ASUS 2U Server:*
+
+    ![](https://github.com/kcox-ByteSpeed/Test_Intel_Documentation/blob/main/Images/ASUS/Setup_BMC/2U_Ports.png)
 
 ### Step 2: Configure BMC Network Settings in the BIOS
 1. Enter the BIOS
@@ -56,7 +59,7 @@
         - Enter the subnet mask.
         - Enter the gateway.
     - If not already done, plug an Ethernet cable into the `DM_LAN (Direct Management) port` of the server (see image above).
-        - The management port is labeled "MGMT" or DM_LAN next to the port.
+        - The management port is labeled "MGMT" next to the port.
 
     ![](https://github.com/kcox-ByteSpeed/Test_Intel_Documentation/blob/main/Images/ASUS/Setup_BMC/2-1-DM_LAN.png)
 
@@ -72,7 +75,7 @@
         - Enter the gateway.
         - This will enable remote management over the Shared LAN Ethernet NICs, which handle both host and management traffic.
     - If not already done, plug an Ethernet cable into the `Shared LAN port` of the server (see image above).
-        - The management port is labeled "MGMT" or DM_LAN next to the port.
+        - The Shared LAN is one of the onboard Ethernet NICs that are not labled MGMT or Console
 
     ![](https://github.com/kcox-ByteSpeed/Test_Intel_Documentation/blob/main/Images/ASUS/Setup_BMC/2-2-Shared_LAN.png)
 
