@@ -27,7 +27,7 @@
 
 </Details>
 <Details closed> 
-    <summary> <h2>AMD</h2> </summary>
+    <summary> <h2>ASUS</h2> </summary>
 
 - [Creating a Custom Fan Profile for ASUS Server Chassis via ASMB11‐iKVM][Fan_Profile]
 - [Setting Up the Baseboard Management Controller (BMC) on ASUS 1U and 2U servers][setup_BMC]
