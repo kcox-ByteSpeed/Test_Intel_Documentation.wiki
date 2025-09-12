@@ -28,7 +28,7 @@
 ## Step-by-Step Guide
 ### Step 1: Connect the Network Cable
 1. Attach the Network Cable
-    - Connect the network cable to the Dedicated Management Port or the Shared Ethernet Port on the server.
+    - Connect the network cable to the Dedicated Management Port (DM_LAN) or the Shared Ethernet Port on the server.
     - Ensure the other end of the cable is connected to your network, either directly or through a network switch/router.
     
 
